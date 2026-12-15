@@ -127,8 +127,8 @@ Started at the Progate Hackathon and developed well past the MVP. I was primary 
 
 <p align="center">
   <b>バックエンド · データ · AI活用</b><br>
-  AIの答えを、きちんと確かめてから使う仕組みをつくっています。
-提案はAI、検証はコード、最後に決めるのは人。</i>
+推測に頼らないAI機能を開発しています。
+提案はAI、検証はコード、最終判断は人。。</i>
 </p>
 
 
