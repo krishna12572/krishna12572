@@ -118,6 +118,14 @@ Started at the Progate Hackathon and developed well past the MVP. I was primary 
 <p align="center"><a href="#english">English</a> | <b>日本語</b></p>
 
 <p align="center">
+  <a href="https://www.linkedin.com/in/krishna-pandey-5b2205345/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="mailto:kp123pkl@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+  <img src="https://img.shields.io/badge/%E6%9D%B1%E4%BA%AC-%E6%B0%B8%E4%BD%8F%E8%80%85-BC002D?style=for-the-badge" alt="東京・永住者">
+  <img src="https://img.shields.io/badge/%E8%8B%B1%E8%AA%9E-%E3%83%8D%E3%82%A4%E3%83%86%E3%82%A3%E3%83%96-1f6feb?style=for-the-badge" alt="英語：ネイティブ">
+  <img src="https://img.shields.io/badge/%E6%97%A5%E6%9C%AC%E8%AA%9E-JLPT%20N1%20180%2F180-2ea043?style=for-the-badge" alt="日本語：JLPT N1 180/180">
+</p>
+
+<p align="center">
   <b>バックエンド · データ · AI活用</b><br>
   「推測しないAI」を作っています：<i>AIが提案し、コードが検証し、不確かなものは人が確認する。</i>
 </p>
