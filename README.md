@@ -1,5 +1,7 @@
 <h1 align="center">Krishna Pandey</h1>
 
+<p align="center"><b>English</b> | <a href="https://github.com/krishna12572/krishna12572/blob/main/README.ja.md">日本語</a></p>
+
 <p align="center">
   <b>Backend · Data · Applied AI</b><br>
   I build AI features that don't guess: <i>the model suggests, code verifies, and anything uncertain goes to a person.</i>
