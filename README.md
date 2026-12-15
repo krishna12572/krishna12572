@@ -218,5 +218,5 @@ Progateハッカソンで始まり、MVP以降も開発を継続。主担当開�
   <img src="https://skillicons.dev/icons?i=py,go,postgres,mysql,js,ts,dart,flutter,docker,githubactions,cloudflare,git,linux&perline=13" alt="Python, Go, PostgreSQL, MySQL, JavaScript, TypeScript, Dart, Flutter, Docker, GitHub Actions, Cloudflare, Git, Linux">
 </p>
 
-**AI** — LLMアプリ · RAG · LLM · Claude / Gemini API · ローカルLLM（Ollama） · Hugging Face<br>
+**AI** — LLMアプリ · RAG · AIの精度評価 · Claude / Gemini API · ローカルLLM（Ollama） · Hugging Face<br>
 **データ** — Snowflake · Databricks · Redshift · SQL Server · PostgreSQL · MySQL
