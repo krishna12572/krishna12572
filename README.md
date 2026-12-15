@@ -127,7 +127,8 @@ Started at the Progate Hackathon and developed well past the MVP. I was primary 
 
 <p align="center">
   <b>バックエンド · データ · AI活用</b><br>
-  「推測しないAI」を作っています：<i>AIが提案し、コードが検証し、不確かなものは人が確認する。</i>
+  AIの答えを、きちんと確かめてから使う仕組みをつくっています。
+提案はAI、検証はコード、最後に決めるのは人。</i>
 </p>
 
 
@@ -217,5 +218,5 @@ Progateハッカソンで始まり、MVP以降も開発を継続。主担当開�
   <img src="https://skillicons.dev/icons?i=py,go,postgres,mysql,js,ts,dart,flutter,docker,githubactions,cloudflare,git,linux&perline=13" alt="Python, Go, PostgreSQL, MySQL, JavaScript, TypeScript, Dart, Flutter, Docker, GitHub Actions, Cloudflare, Git, Linux">
 </p>
 
-**AI** — LLMアプリ · RAG · LLMの評価 · Claude / Gemini API · ローカルLLM（Ollama） · Hugging Face<br>
+**AI** — LLMアプリ · RAG · LLM · Claude / Gemini API · ローカルLLM（Ollama） · Hugging Face<br>
 **データ** — Snowflake · Databricks · Redshift · SQL Server · PostgreSQL · MySQL
