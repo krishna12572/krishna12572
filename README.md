@@ -132,7 +132,7 @@ Started at the Progate Hackathon and developed well past the MVP. I was primary 
 
 
 <p align="center">
-  <b>テンプル大学ジャパンキャンパス</b> コンピュータサイエンス専攻（2028年卒業見込み）&nbsp;·&nbsp; <b>株式会社Quollio Technologies</b> ソフトウェアエンジニアインターン（バックエンド／データ基盤）
+  <b>テンプル大学ジャパンキャンパス</b> コンピュータサイエンス専攻（2028年卒業見込み）&nbsp;·&nbsp; <b>株式会社Quollio Technologies</b> ソフトウェアエンジニア長期インターン（バックエンド／データ基盤）
 </p>
 
 <br>
