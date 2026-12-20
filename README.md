@@ -43,7 +43,7 @@
       <a href="https://github.com/krishna12572/order-email-to-sheets"><img src="https://raw.githubusercontent.com/krishna12572/order-email-to-sheets/main/docs/dashboard.png" alt="Order dashboard"></a>
       <h3>📨 <a href="https://github.com/krishna12572/order-email-to-sheets">order-email-to-sheets</a></h3>
       Order emails → spreadsheet rows, with AI only where rules fail, and every AI answer checked by code.<br>
-      ▶ <a href="https://youtu.be/w7d6C7DBz3E"><b>Watch the 1:39 demo</b></a><br><br>
+      ▶ <a href="https://youtu.be/X54GHKIGAhM"><b>Watch the 1:39 demo</b></a><br><br>
       <code>Apps Script</code> <code>Claude</code> <code>Gemini</code> <code>Python</code>
     </td>
     <td width="33%" valign="top">
@@ -62,7 +62,7 @@
 </table>
 
 ### 📨 order-email-to-sheets: AI that can't silently get an order wrong
-Reads Japanese and English order emails and writes them to Google Sheets, running entirely inside the customer's own Google account. ▶ [Demo video (1:39)](https://youtu.be/w7d6C7DBz3E)
+Reads Japanese and English order emails and writes them to Google Sheets, running entirely inside the customer's own Google account. ▶ [Demo video (1:39)](https://youtu.be/X54GHKIGAhM)
 
 - **Rules first, then AI:** an LLM (Claude or Gemini) is used only for emails the rules can't read. It copies values as written; tested code converts dates and checks that every product and quantity really appears in the email.
 - **Measured:** on 104 labelled emails with a local Japanese model (ELYZA via Ollama), automation rose from **74% to 93% with 0 silent errors**, calling the LLM on only 38 emails. The benchmark also caught a silent bug in my own rule parser.
@@ -127,12 +127,12 @@ Started at the Progate Hackathon and developed well past the MVP. I was primary 
 
 <p align="center">
   <b>バックエンド · データ · AI活用</b><br>
-  推測に頼らないAI機能を開発しています。<br><i>提案はAI、検証はコード、最終判断は人。</i>
+  「推測しないAI」を作っています：<i>AIが提案し、コードが検証し、不確かなものは人が確認する。</i>
 </p>
 
 
 <p align="center">
-  <b>テンプル大学ジャパンキャンパス</b> コンピュータサイエンス専攻（2028年卒業見込み）&nbsp;·&nbsp; <b>株式会社Quollio Technologies</b> ソフトウェアエンジニア長期インターン（バックエンド／データ基盤）
+  <b>テンプル大学ジャパンキャンパス</b> コンピュータサイエンス専攻（2028年卒業見込み）&nbsp;·&nbsp; <b>株式会社Quollio Technologies</b> ソフトウェアエンジニアインターン（バックエンド／データ基盤）
 </p>
 
 <br>
@@ -156,7 +156,7 @@ Started at the Progate Hackathon and developed well past the MVP. I was primary 
     <td width="33%" valign="top">
       <h3>📨 <a href="https://github.com/krishna12572/order-email-to-sheets">受注メール自動転記ツール</a></h3>
       注文メールをスプレッドシートへ自動転記。ルールで読めないメールだけAIが読み取り、AIの答えはすべてコードが照合。<br>
-      ▶ <a href="https://youtu.be/w7d6C7DBz3E"><b>デモ動画（1:39）</b></a><br><br>
+      ▶ <a href="https://youtu.be/X54GHKIGAhM"><b>デモ動画（1:39）</b></a><br><br>
       <code>Apps Script</code> <code>Claude</code> <code>Gemini</code> <code>Python</code>
     </td>
     <td width="33%" valign="top">
@@ -173,7 +173,7 @@ Started at the Progate Hackathon and developed well past the MVP. I was primary 
 </table>
 
 ### 📨 受注メール自動転記ツール：AIが「気づかれない誤登録」をしない仕組み
-日本語・英語の注文メールを読み取り、Googleスプレッドシートへ登録します。お客様自身のGoogleアカウント内だけで動作します。▶ [デモ動画（1:39）](https://youtu.be/w7d6C7DBz3E)
+日本語・英語の注文メールを読み取り、Googleスプレッドシートへ登録します。お客様自身のGoogleアカウント内だけで動作します。▶ [デモ動画（1:39）](https://youtu.be/X54GHKIGAhM)
 
 - **まずルール、次にAI：** LLM（Claude または Gemini）はルールで読めないメールだけに使用。AIは値を原文どおり書き出すだけで、日付の変換や「商品名・数量が本文に本当に書いてあるか」の照合はテスト済みのコードが行います。
 - **効果を測定：** ラベル付きの104通で、ローカルの日本語モデル（ELYZA、Ollama経由）を使い、**自動処理率を74%から93%に改善、誤登録は0件**。LLMを呼んだのは38通だけ。評価の過程で、自分のルール側の気づかれないバグも発見しました。
@@ -190,7 +190,7 @@ Progateハッカソンで始まり、MVP以降も開発を継続。主担当開�
 
 ## 💼 職歴
 
-**株式会社Quollio Technologies**（データカタログSaaS）、*ソフトウェアエンジニア長期インターン（バックエンド／データ基盤）*、2026年8月〜現在
+**株式会社Quollio Technologies**（データカタログSaaS）、*ソフトウェアエンジニアインターン（バックエンド／データ基盤）*、2026年8月〜現在
 
 - **メタデータスキャナー**の開発：お客様のデータベース（PostgreSQL、Snowflake、SQL Server、Databricks等）からスキーマ・テーブル・カラム情報を収集するPythonコネクタ
 - PostgreSQLのスキーマ絞り込みで5件のバグを修正。さらに実際のクラウドDBで検証し、**単体テストでは見つからなかった2件**を追加で発見。テスト12件と検証レポートを追加
@@ -217,5 +217,5 @@ Progateハッカソンで始まり、MVP以降も開発を継続。主担当開�
   <img src="https://skillicons.dev/icons?i=py,go,postgres,mysql,js,ts,dart,flutter,docker,githubactions,cloudflare,git,linux&perline=13" alt="Python, Go, PostgreSQL, MySQL, JavaScript, TypeScript, Dart, Flutter, Docker, GitHub Actions, Cloudflare, Git, Linux">
 </p>
 
-**AI** — LLMアプリ · RAG · AIの精度評価 · Claude / Gemini API · ローカルLLM（Ollama） · Hugging Face<br>
+**AI** — LLMアプリ · RAG · LLMの評価 · Claude / Gemini API · ローカルLLM（Ollama） · Hugging Face<br>
 **データ** — Snowflake · Databricks · Redshift · SQL Server · PostgreSQL · MySQL
