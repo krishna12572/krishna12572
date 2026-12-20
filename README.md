@@ -18,7 +18,7 @@
 </p>
 
 <p align="center">
-  CS @ <b>Temple University, Japan Campus</b> ('28) &nbsp;·&nbsp; Software Engineer Intern (Backend / Data Platform) @ <b>Quollio Technologies</b>
+  CS @ <b>Temple University, Japan Campus</b> ('28) &nbsp;·&nbsp; Software Engineer Intern (long-term, Backend / Data Platform) @ <b>Quollio Technologies</b>
 </p>
 
 <br>
@@ -43,7 +43,7 @@
       <a href="https://github.com/krishna12572/order-email-to-sheets"><img src="https://raw.githubusercontent.com/krishna12572/order-email-to-sheets/main/docs/dashboard.png" alt="Order dashboard"></a>
       <h3>📨 <a href="https://github.com/krishna12572/order-email-to-sheets">order-email-to-sheets</a></h3>
       Order emails → spreadsheet rows, with AI only where rules fail, and every AI answer checked by code.<br>
-      ▶ <a href="https://youtu.be/X54GHKIGAhM"><b>Watch the 1:39 demo</b></a><br><br>
+      ▶ <a href="https://youtu.be/w7d6C7DBz3E"><b>Watch the 1:39 demo</b></a><br><br>
       <code>Apps Script</code> <code>Claude</code> <code>Gemini</code> <code>Python</code>
     </td>
     <td width="33%" valign="top">
@@ -62,7 +62,7 @@
 </table>
 
 ### 📨 order-email-to-sheets: AI that can't silently get an order wrong
-Reads Japanese and English order emails and writes them to Google Sheets, running entirely inside the customer's own Google account. ▶ [Demo video (1:39)](https://youtu.be/X54GHKIGAhM)
+Reads Japanese and English order emails and writes them to Google Sheets, running entirely inside the customer's own Google account. ▶ [Demo video (1:39)](https://youtu.be/w7d6C7DBz3E)
 
 - **Rules first, then AI:** an LLM (Claude or Gemini) is used only for emails the rules can't read. It copies values as written; tested code converts dates and checks that every product and quantity really appears in the email.
 - **Measured:** on 104 labelled emails with a local Japanese model (ELYZA via Ollama), automation rose from **74% to 93% with 0 silent errors**, calling the LLM on only 38 emails. The benchmark also caught a silent bug in my own rule parser.
@@ -79,7 +79,7 @@ Started at the Progate Hackathon and developed well past the MVP. I was primary 
 
 ## 💼 Experience
 
-**Quollio Technologies** (data catalog SaaS), *Software Engineer Intern, Backend / Data Platform*, Aug 2026 – present
+**Quollio Technologies** (data catalog SaaS), *Software Engineer Intern (long-term), Backend / Data Platform*, Aug 2026 – present
 
 - Build the **metadata scanner**: Python connectors that collect schemas, tables and columns from customer databases (PostgreSQL, Snowflake, SQL Server, Databricks…)
 - Fixed 5 bugs in PostgreSQL schema filtering, then tested on live cloud databases and found **2 more that unit tests had missed**; added 12 tests and a verification report
@@ -95,6 +95,7 @@ Started at the Progate Hackathon and developed well past the MVP. I was primary 
 
 | Project | What it is |
 |---|---|
+| 🛡️ [**pkgsentry**](https://github.com/krishna12572/pkgsentry) | Catches malicious npm packages before install: install-hook tracing, release diffing and attack-chain correlation, as a CLI and GitHub Action. 0 false blocks on 288 popular packages. |
 | 🔐 [**auth-server**](https://github.com/krishna12572/auth-server) | GraphQL auth in Go: JWT access + rotating refresh tokens, Postgres/Ent. Refuses to start without a strong secret; tests in CI. |
 | 🗄️ [**db-metadata-scanner**](https://github.com/krishna12572/db-metadata-scanner) | Scans PostgreSQL/MySQL schemas (tables, columns, keys) into JSON for data catalogs, with a no-setup SQLite demo. |
 
@@ -107,7 +108,8 @@ Started at the Progate Hackathon and developed well past the MVP. I was primary 
 </p>
 
 **AI** — LLM apps · RAG · LLM evaluation · Claude & Gemini APIs · local LLMs (Ollama) · Hugging Face<br>
-**Data** — Snowflake · Databricks · Redshift · SQL Server · PostgreSQL · MySQL
+**Data** — Snowflake · Databricks · Redshift · SQL Server · PostgreSQL · MySQL<br>
+**Security** — npm supply-chain scanning · static analysis · SARIF / GitHub code scanning
 
 ---
 
@@ -127,12 +129,12 @@ Started at the Progate Hackathon and developed well past the MVP. I was primary 
 
 <p align="center">
   <b>バックエンド · データ · AI活用</b><br>
-  「推測しないAI」を作っています：<i>AIが提案し、コードが検証し、不確かなものは人が確認する。</i>
+  推測に頼らないAI機能を開発しています。<br><i>提案はAI、検証はコード、最終判断は人。</i>
 </p>
 
 
 <p align="center">
-  <b>テンプル大学ジャパンキャンパス</b> コンピュータサイエンス専攻（2028年卒業見込み）&nbsp;·&nbsp; <b>株式会社Quollio Technologies</b> ソフトウェアエンジニアインターン（バックエンド／データ基盤）
+  <b>テンプル大学ジャパンキャンパス</b> コンピュータサイエンス専攻（2028年卒業見込み）&nbsp;·&nbsp; <b>株式会社Quollio Technologies</b> ソフトウェアエンジニア長期インターン（バックエンド／データ基盤）
 </p>
 
 <br>
@@ -156,7 +158,7 @@ Started at the Progate Hackathon and developed well past the MVP. I was primary 
     <td width="33%" valign="top">
       <h3>📨 <a href="https://github.com/krishna12572/order-email-to-sheets">受注メール自動転記ツール</a></h3>
       注文メールをスプレッドシートへ自動転記。ルールで読めないメールだけAIが読み取り、AIの答えはすべてコードが照合。<br>
-      ▶ <a href="https://youtu.be/X54GHKIGAhM"><b>デモ動画（1:39）</b></a><br><br>
+      ▶ <a href="https://youtu.be/w7d6C7DBz3E"><b>デモ動画（1:39）</b></a><br><br>
       <code>Apps Script</code> <code>Claude</code> <code>Gemini</code> <code>Python</code>
     </td>
     <td width="33%" valign="top">
@@ -173,7 +175,7 @@ Started at the Progate Hackathon and developed well past the MVP. I was primary 
 </table>
 
 ### 📨 受注メール自動転記ツール：AIが「気づかれない誤登録」をしない仕組み
-日本語・英語の注文メールを読み取り、Googleスプレッドシートへ登録します。お客様自身のGoogleアカウント内だけで動作します。▶ [デモ動画（1:39）](https://youtu.be/X54GHKIGAhM)
+日本語・英語の注文メールを読み取り、Googleスプレッドシートへ登録します。お客様自身のGoogleアカウント内だけで動作します。▶ [デモ動画（1:39）](https://youtu.be/w7d6C7DBz3E)
 
 - **まずルール、次にAI：** LLM（Claude または Gemini）はルールで読めないメールだけに使用。AIは値を原文どおり書き出すだけで、日付の変換や「商品名・数量が本文に本当に書いてあるか」の照合はテスト済みのコードが行います。
 - **効果を測定：** ラベル付きの104通で、ローカルの日本語モデル（ELYZA、Ollama経由）を使い、**自動処理率を74%から93%に改善、誤登録は0件**。LLMを呼んだのは38通だけ。評価の過程で、自分のルール側の気づかれないバグも発見しました。
@@ -190,7 +192,7 @@ Progateハッカソンで始まり、MVP以降も開発を継続。主担当開�
 
 ## 💼 職歴
 
-**株式会社Quollio Technologies**（データカタログSaaS）、*ソフトウェアエンジニアインターン（バックエンド／データ基盤）*、2026年8月〜現在
+**株式会社Quollio Technologies**（データカタログSaaS）、*ソフトウェアエンジニア長期インターン（バックエンド／データ基盤）*、2026年8月〜現在
 
 - **メタデータスキャナー**の開発：お客様のデータベース（PostgreSQL、Snowflake、SQL Server、Databricks等）からスキーマ・テーブル・カラム情報を収集するPythonコネクタ
 - PostgreSQLのスキーマ絞り込みで5件のバグを修正。さらに実際のクラウドDBで検証し、**単体テストでは見つからなかった2件**を追加で発見。テスト12件と検証レポートを追加
@@ -206,6 +208,7 @@ Progateハッカソンで始まり、MVP以降も開発を継続。主担当開�
 
 | プロジェクト | 内容 |
 |---|---|
+| 🛡️ [**pkgsentry**](https://github.com/krishna12572/pkgsentry) | インストール前に悪意のあるnpmパッケージを検出。インストールフックの追跡、リリース差分、攻撃パターンの相関分析を使用し、CLIとGitHub Actionで動作。人気パッケージ288件で誤ブロック0件。 |
 | 🔐 [**auth-server**](https://github.com/krishna12572/auth-server) | Go製のGraphQL認証サーバー：JWTアクセストークン＋ローテーションするリフレッシュトークン、Postgres/Ent。安全な秘密鍵がないと起動しない設計、CIでテスト。 |
 | 🗄️ [**db-metadata-scanner**](https://github.com/krishna12572/db-metadata-scanner) | PostgreSQL/MySQLのスキーマ（テーブル・カラム・キー）をデータカタログ用のJSONに変換。セットアップ不要のSQLiteデモ付き。 |
 
@@ -217,5 +220,6 @@ Progateハッカソンで始まり、MVP以降も開発を継続。主担当開�
   <img src="https://skillicons.dev/icons?i=py,go,postgres,mysql,js,ts,dart,flutter,docker,githubactions,cloudflare,git,linux&perline=13" alt="Python, Go, PostgreSQL, MySQL, JavaScript, TypeScript, Dart, Flutter, Docker, GitHub Actions, Cloudflare, Git, Linux">
 </p>
 
-**AI** — LLMアプリ · RAG · LLMの評価 · Claude / Gemini API · ローカルLLM（Ollama） · Hugging Face<br>
-**データ** — Snowflake · Databricks · Redshift · SQL Server · PostgreSQL · MySQL
+**AI** — LLMアプリ · RAG · AIの精度評価 · Claude / Gemini API · ローカルLLM（Ollama） · Hugging Face<br>
+**データ** — Snowflake · Databricks · Redshift · SQL Server · PostgreSQL · MySQL<br>
+**セキュリティ** — npmサプライチェーンの検査 · 静的解析 · SARIF / GitHubコードスキャン
