@@ -27,7 +27,7 @@
   <tr>
     <td align="center" width="20%"><h2>93%</h2><sub>orders automated<br>(74% with rules alone)</sub></td>
     <td align="center" width="20%"><h2>0</h2><sub>silent errors<br>on a 104-email benchmark</sub></td>
-    <td align="center" width="20%"><h2>75–80%</h2><sub>accuracy on confident<br>table classifications</sub></td>
+    <td align="center" width="20%"><h2>288</h2><sub>popular npm packages<br>scanned, 0 false blocks</sub></td>
     <td align="center" width="20%"><h2>🥇 1st</h2><sub>alliz × Code Chrysalis<br>Hackathon 2026</sub></td>
     <td align="center" width="20%"><h2>3</h2><sub>engineering<br>internships</sub></td>
   </tr>
@@ -40,8 +40,8 @@
 <table>
   <tr>
     <td width="33%" valign="top">
-      <a href="https://github.com/krishna12572/order-email-to-sheets"><img src="https://raw.githubusercontent.com/krishna12572/order-email-to-sheets/main/docs/dashboard.png" alt="Order dashboard"></a>
-      <h3>📨 <a href="https://github.com/krishna12572/order-email-to-sheets">order-email-to-sheets</a></h3>
+      <a href="https://github.com/krishna12572/order-email-to-sheets-demo"><img src="https://raw.githubusercontent.com/krishna12572/order-email-to-sheets-demo/main/docs/dashboard.png" alt="Order dashboard"></a>
+      <h3>📨 <a href="https://github.com/krishna12572/order-email-to-sheets-demo">order-email-to-sheets</a></h3>
       Order emails → spreadsheet rows, with AI only where rules fail, and every AI answer checked by code.<br>
       ▶ <a href="https://youtu.be/w7d6C7DBz3E"><b>Watch the 1:39 demo</b></a><br><br>
       <code>Apps Script</code> <code>Claude</code> <code>Gemini</code> <code>Python</code>
@@ -83,7 +83,7 @@ Started at the Progate Hackathon and developed well past the MVP. I was primary 
 
 - Build the **metadata scanner**: Python connectors that collect schemas, tables and columns from customer databases (PostgreSQL, Snowflake, SQL Server, Databricks…)
 - Fixed 5 bugs in PostgreSQL schema filtering, then tested on live cloud databases and found **2 more that unit tests had missed**; added 12 tests and a verification report
-- ML PoC: classified tables from metadata alone with a small local model (21-class taxonomy, ~370 labelled tables), reaching **75–80% accuracy on high-confidence predictions** vs. ~5% random, which led to a human-in-the-loop design
+- ML PoC: tested whether a small local model can classify tables from metadata alone (zero-shot, ~20 categories). Found that the score gap between the top two predictions separates reliable from uncertain ones, which led to a human-in-the-loop design
 
 **TECH-BASE**, *PHP Engineer Intern & Sub-leader*, May – Jun 2026: led stand-ups, reviews and reports for a 6-person team, all in Japanese. **🥇 1st place as a team.**
 
@@ -143,7 +143,7 @@ Started at the Progate Hackathon and developed well past the MVP. I was primary 
   <tr>
     <td align="center" width="20%"><h2>93%</h2><sub>注文の自動処理率<br>（ルールのみでは74%）</sub></td>
     <td align="center" width="20%"><h2>0件</h2><sub>誤登録<br>（104通の評価データ）</sub></td>
-    <td align="center" width="20%"><h2>75–80%</h2><sub>高確信度での<br>テーブル分類の正解率</sub></td>
+    <td align="center" width="20%"><h2>288件</h2><sub>人気npmパッケージで<br>誤ブロック0件</sub></td>
     <td align="center" width="20%"><h2>🥇 1位</h2><sub>alliz × Code Chrysalis<br>Hackathon 2026（チーム）</sub></td>
     <td align="center" width="20%"><h2>3社</h2><sub>エンジニア<br>インターン経験</sub></td>
   </tr>
@@ -156,7 +156,7 @@ Started at the Progate Hackathon and developed well past the MVP. I was primary 
 <table>
   <tr>
     <td width="33%" valign="top">
-      <h3>📨 <a href="https://github.com/krishna12572/order-email-to-sheets">受注メール自動転記ツール</a></h3>
+      <h3>📨 <a href="https://github.com/krishna12572/order-email-to-sheets-demo">受注メール自動転記ツール</a></h3>
       注文メールをスプレッドシートへ自動転記。ルールで読めないメールだけAIが読み取り、AIの答えはすべてコードが照合。<br>
       ▶ <a href="https://youtu.be/w7d6C7DBz3E"><b>デモ動画（1:39）</b></a><br><br>
       <code>Apps Script</code> <code>Claude</code> <code>Gemini</code> <code>Python</code>
@@ -196,7 +196,7 @@ Progateハッカソンで始まり、MVP以降も開発を継続。主担当開�
 
 - **メタデータスキャナー**の開発：お客様のデータベース（PostgreSQL、Snowflake、SQL Server、Databricks等）からスキーマ・テーブル・カラム情報を収集するPythonコネクタ
 - PostgreSQLのスキーマ絞り込みで5件のバグを修正。さらに実際のクラウドDBで検証し、**単体テストでは見つからなかった2件**を追加で発見。テスト12件と検証レポートを追加
-- 機械学習のPoC：メタデータだけからテーブルの種類を小型のローカルモデルで分類（21分類、約370件のラベル付きデータ）。**高確信度の予測で正解率75〜80%**（ランダムでは約5%）を示し、人の確認と組み合わせた設計を提案
+- 機械学習のPoC：メタデータだけからテーブルの種類を小型のローカルモデルで分類できるかを検証（ゼロショット、約20分類）。上位2候補のスコア差で信頼できる予測を見分けられることを示し、人の確認と組み合わせた設計を提案
 
 **TECH-BASE**、*PHPエンジニアインターン・サブリーダー*、2026年5月〜6月：6人チームの朝会・レビュー・報告をすべて日本語で担当。**チームで🥇 1位を獲得。**
 
